@@ -1,0 +1,16 @@
+Retrieval-Augmented Generation (RAG) Overview
+
+Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with text generation. Instead of relying solely on the knowledge memorized during training, a RAG system fetches relevant external documents at query time and passes them as context to a Large Language Model (LLM).
+
+Why Use RAG?
+1. Reduces Hallucinations: Grounding answers in retrieved source documents makes responses more factual and verifiable.
+2. Up-to-Date Knowledge: New documents can be added to the vector database without retraining the LLM.
+3. Domain Specificity: Organizations can connect private PDFs, wikis, and reports securely.
+
+The RAG Data Ingestion Pipeline
+Before a RAG system can answer questions, raw documents must go through an ingestion pipeline:
+- Document Loading: Reading files such as TXT, PDF, or Markdown.
+- Text Cleaning: Removing extra whitespace, broken line wraps, and formatting noise.
+- Chunking: Splitting long documents into smaller pieces so they fit embedding model limits and improve search precision.
+- Embedding Generation: Converting text chunks into dense numerical vectors using an embedding model like all-MiniLM-L6-v2.
+- Vector Storage: Saving vectors and metadata in a vector database such as ChromaDB for fast similarity search.

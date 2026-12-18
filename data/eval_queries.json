@@ -1,0 +1,22 @@
+[
+  {
+    "query": "Why does RAG reduce hallucinations in LLMs?",
+    "relevant_source": "rag_overview.txt",
+    "answer_bearing_text": "Grounding answers in retrieved source documents makes responses more factual and verifiable"
+  },
+  {
+    "query": "What happens during the embedding generation step of the ingestion pipeline?",
+    "relevant_source": "rag_overview.txt",
+    "answer_bearing_text": "Converting text chunks into dense numerical vectors using an embedding model"
+  },
+  {
+    "query": "What is the main drawback of fixed-size chunking?",
+    "relevant_source": "chunking_strategies.txt",
+    "answer_bearing_text": "ignores word and sentence boundaries, which can cut important ideas in half"
+  },
+  {
+    "query": "In what order does recursive chunking try separators?",
+    "relevant_source": "chunking_strategies.txt",
+    "answer_bearing_text": "first paragraphs (\\n\\n), then lines (\\n), then sentences (. ), and finally spaces or characters"
+  }
+]

@@ -1,0 +1,15 @@
+Chunking Strategies in RAG Systems
+
+Choosing the right chunking strategy is one of the most important decisions in a RAG pipeline. If chunks are too small, they lose surrounding context. If chunks are too large, irrelevant text dilutes the embedding vector and lowers retrieval accuracy.
+
+1. Fixed-Size Chunking
+Fixed-size chunking splits text into uniform blocks of N characters (for example, 500 characters). It is simple and fast, but it ignores word and sentence boundaries, which can cut important ideas in half.
+
+2. Overlapping Chunking
+Overlapping chunking uses a sliding window. For instance, a 500-character chunk with a 100-character overlap shares its last 100 characters with the next chunk. This helps preserve context across chunk boundaries at the cost of storing more chunks.
+
+3. Sentence-Based Chunking
+Sentence-based chunking groups complete sentences together until reaching a target character limit. Because it never splits mid-sentence, each chunk remains grammatically complete and easier to read.
+
+4. Recursive Chunking
+Recursive chunking splits text using a hierarchy of natural separators: first paragraphs (\n\n), then lines (\n), then sentences (. ), and finally spaces or characters. This keeps related paragraphs together whenever possible while still respecting maximum size limits.
